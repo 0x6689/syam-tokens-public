@@ -1,7 +1,7 @@
 {
   "v": 1,
-  "updated_at": "2026-12-10T17:42:37.653Z",
-  "total": 752,
+  "updated_at": "2026-12-10T17:47:46.608Z",
+  "total": 753,
   "tokens": [
     {
       "token_hash": "aba64741cfcd162fbd9d5dee4b81f8fac2906ed6f12c5283f241dd4f5d9cb423",
@@ -8281,6 +8281,23 @@
       "revokedAt": null,
       "expiresAt": null,
       "created_at": "2026-12-10T17:42:34.884Z"
+    },
+    {
+      "id": "b50219d917d8f7cc",
+      "token_hash": "b50219d917d8f7cc29f2d5a4b87823242ff8dd0a467318c910d87dcd1af231e4",
+      "token_hash_legacy": "97acabea0b5c1b6ea1603c2aa837031a7d4058716d026d8e562fcfb2fa9d337d",
+      "hash_algo": "v2",
+      "bot_id": "8938630380",
+      "username": "otapengenkawin",
+      "owner": "1925763520",
+      "user": "otapengenkawin",
+      "role": "USER",
+      "status": "active",
+      "sc": "tele",
+      "revoked": false,
+      "revokedAt": null,
+      "expiresAt": null,
+      "created_at": "2026-12-10T17:47:43.464Z"
     }
   ]
 }
