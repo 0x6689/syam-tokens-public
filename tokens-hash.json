@@ -1,7 +1,7 @@
 {
   "v": 1,
-  "updated_at": "2026-12-10T18:12:26.309Z",
-  "total": 755,
+  "updated_at": "2026-12-10T20:31:46.684Z",
+  "total": 756,
   "tokens": [
     {
       "token_hash": "aba64741cfcd162fbd9d5dee4b81f8fac2906ed6f12c5283f241dd4f5d9cb423",
@@ -8332,6 +8332,23 @@
       "revokedAt": null,
       "expiresAt": null,
       "created_at": "2026-12-10T18:12:23.623Z"
+    },
+    {
+      "id": "9fceea18579332e6",
+      "token_hash": "9fceea18579332e6ba08172a608f12876f90ac1dc400bd62bdbd90f10fa5aa33",
+      "token_hash_legacy": "d8531d73eb244841f1d61f9f35a7efa3296f61326e887adb634c0ac70f1eb35e",
+      "hash_algo": "v2",
+      "bot_id": "8658783769",
+      "username": "manxofficial",
+      "owner": "1256823472",
+      "user": "manxofficial",
+      "role": "USER",
+      "status": "active",
+      "sc": "tele",
+      "revoked": false,
+      "revokedAt": null,
+      "expiresAt": null,
+      "created_at": "2026-12-10T20:31:43.996Z"
     }
   ]
 }
