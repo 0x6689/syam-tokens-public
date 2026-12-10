@@ -1,7 +1,7 @@
 {
   "v": 1,
-  "updated_at": "2026-12-10T17:52:07.207Z",
-  "total": 754,
+  "updated_at": "2026-12-10T18:12:26.309Z",
+  "total": 755,
   "tokens": [
     {
       "token_hash": "aba64741cfcd162fbd9d5dee4b81f8fac2906ed6f12c5283f241dd4f5d9cb423",
@@ -8315,6 +8315,23 @@
       "revokedAt": null,
       "expiresAt": null,
       "created_at": "2026-12-10T17:52:04.555Z"
+    },
+    {
+      "id": "43290005281ca730",
+      "token_hash": "43290005281ca7300f3dae93e86d63019e2509b78d902a150037222c01a45960",
+      "token_hash_legacy": "98407d1a06c28ef19dfc99f297a36133fb1c64c3f25a13c8f8e6e27e0c244850",
+      "hash_algo": "v2",
+      "bot_id": "9005226775",
+      "username": "justcallmebila",
+      "owner": "8830967443",
+      "user": "justcallmebila",
+      "role": "USER",
+      "status": "active",
+      "sc": "tele",
+      "revoked": false,
+      "revokedAt": null,
+      "expiresAt": null,
+      "created_at": "2026-12-10T18:12:23.623Z"
     }
   ]
 }
