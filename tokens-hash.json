@@ -1,7 +1,7 @@
 {
   "v": 1,
-  "updated_at": "2026-12-10T21:08:57.862Z",
-  "total": 757,
+  "updated_at": "2026-12-10T21:09:09.193Z",
+  "total": 758,
   "tokens": [
     {
       "token_hash": "aba64741cfcd162fbd9d5dee4b81f8fac2906ed6f12c5283f241dd4f5d9cb423",
@@ -8366,6 +8366,23 @@
       "revokedAt": null,
       "expiresAt": null,
       "created_at": "2026-12-10T21:08:55.505Z"
+    },
+    {
+      "id": "8d54e6a7a2b68246",
+      "token_hash": "8d54e6a7a2b682464337e702152e3156c5ba2ee0d435181e55f808fda52290ec",
+      "token_hash_legacy": "9ca33c732c6fc0dfe33b1b0fece43ddcc837d00be7d73e0a6a3a705d1f210f0c",
+      "hash_algo": "v2",
+      "bot_id": "9230457638",
+      "username": "gibran_officiall",
+      "owner": "1353925715",
+      "user": "gibran_officiall",
+      "role": "USER",
+      "status": "active",
+      "sc": "tele",
+      "revoked": false,
+      "revokedAt": null,
+      "expiresAt": null,
+      "created_at": "2026-12-10T21:09:06.318Z"
     }
   ]
 }
