@@ -1,7 +1,7 @@
 {
   "v": 1,
-  "updated_at": "2026-12-11T05:07:09.704Z",
-  "total": 765,
+  "updated_at": "2026-12-11T05:18:25.099Z",
+  "total": 766,
   "tokens": [
     {
       "token_hash": "aba64741cfcd162fbd9d5dee4b81f8fac2906ed6f12c5283f241dd4f5d9cb423",
@@ -8502,6 +8502,23 @@
       "revokedAt": null,
       "expiresAt": null,
       "created_at": "2026-12-11T05:07:07.365Z"
+    },
+    {
+      "id": "1cd818b86261d4e6",
+      "token_hash": "1cd818b86261d4e61d3e1489186d77927cb141690d1d0e2a26adb2654e205598",
+      "token_hash_legacy": "c9fe57a0ccaa48646ad865f6d098c80724ec6105305a85ab490ece55a19f001f",
+      "hash_algo": "v2",
+      "bot_id": "9296003033",
+      "username": "deletepermanen",
+      "owner": "8945751055",
+      "user": "deletepermanen",
+      "role": "USER",
+      "status": "active",
+      "sc": "tele",
+      "revoked": false,
+      "revokedAt": null,
+      "expiresAt": null,
+      "created_at": "2026-12-11T05:18:22.655Z"
     }
   ]
 }
