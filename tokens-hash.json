@@ -1,7 +1,7 @@
 {
   "v": 1,
-  "updated_at": "2026-12-11T06:00:48.868Z",
-  "total": 767,
+  "updated_at": "2026-12-11T07:10:39.035Z",
+  "total": 768,
   "tokens": [
     {
       "token_hash": "aba64741cfcd162fbd9d5dee4b81f8fac2906ed6f12c5283f241dd4f5d9cb423",
@@ -8536,6 +8536,23 @@
       "revokedAt": null,
       "expiresAt": null,
       "created_at": "2026-12-11T06:00:45.864Z"
+    },
+    {
+      "id": "8a83f1468dc6432f",
+      "token_hash": "8a83f1468dc6432ff188064b76570bb892b2661016d39aa0bee3b692aa959f14",
+      "token_hash_legacy": "09179a6fa423de6ffd392bbdaf558e97709dd2b36108a6d4c6caa866f8ad9c9b",
+      "hash_algo": "v2",
+      "bot_id": "9074384628",
+      "username": "official_coindesk_support1835",
+      "owner": "8935792622",
+      "user": "official_coindesk_support1835",
+      "role": "USER",
+      "status": "active",
+      "sc": "tele",
+      "revoked": false,
+      "revokedAt": null,
+      "expiresAt": null,
+      "created_at": "2026-12-11T07:10:35.989Z"
     }
   ]
 }
