@@ -1,7 +1,7 @@
 {
   "v": 1,
-  "updated_at": "2026-12-11T12:36:08.835Z",
-  "total": 781,
+  "updated_at": "2026-12-11T13:05:24.200Z",
+  "total": 782,
   "tokens": [
     {
       "token_hash": "aba64741cfcd162fbd9d5dee4b81f8fac2906ed6f12c5283f241dd4f5d9cb423",
@@ -8774,6 +8774,23 @@
       "revokedAt": null,
       "expiresAt": null,
       "created_at": "2026-12-11T12:36:06.304Z"
+    },
+    {
+      "id": "d0038a3c1864504b",
+      "token_hash": "d0038a3c1864504b81f6df5ce183e18eb188378cbe67bb5269a32ed3cbe01a9c",
+      "token_hash_legacy": "e5cafb7aa0f900063b5794b177891b73bdc29dddd99fbb1e22e877deee36d1a5",
+      "hash_algo": "v2",
+      "bot_id": "8878900221",
+      "username": "clickyattim",
+      "owner": "2136074474",
+      "user": "clickyattim",
+      "role": "USER",
+      "status": "active",
+      "sc": "tele",
+      "revoked": false,
+      "revokedAt": null,
+      "expiresAt": null,
+      "created_at": "2026-12-11T13:05:21.931Z"
     }
   ]
 }
