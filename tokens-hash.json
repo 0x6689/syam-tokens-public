@@ -1,7 +1,7 @@
 {
   "v": 1,
-  "updated_at": "2026-12-14T06:08:28.458Z",
-  "total": 825,
+  "updated_at": "2026-12-14T06:09:06.646Z",
+  "total": 826,
   "tokens": [
     {
       "token_hash": "aba64741cfcd162fbd9d5dee4b81f8fac2906ed6f12c5283f241dd4f5d9cb423",
@@ -9522,6 +9522,23 @@
       "revokedAt": null,
       "expiresAt": null,
       "created_at": "2026-12-14T06:08:26.232Z"
+    },
+    {
+      "id": "43c33a5424cc10d0",
+      "token_hash": "43c33a5424cc10d0080db53f2d568ff006e2cb6a8193a3292dd42437ec112092",
+      "token_hash_legacy": "a207d6ec7bb701e1f1fc5ab7df819cae976924884edc376614e0db45240e5aa9",
+      "hash_algo": "v2",
+      "bot_id": "8206217704",
+      "username": "robetzstur",
+      "owner": "8407646106",
+      "user": "robetzstur",
+      "role": "USER",
+      "status": "active",
+      "sc": "tele",
+      "revoked": false,
+      "revokedAt": null,
+      "expiresAt": null,
+      "created_at": "2026-12-14T06:09:04.033Z"
     }
   ]
 }
