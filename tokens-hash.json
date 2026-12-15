@@ -1,7 +1,7 @@
 {
   "v": 1,
-  "updated_at": "2026-12-15T04:54:26.343Z",
-  "total": 840,
+  "updated_at": "2026-12-15T06:49:09.782Z",
+  "total": 841,
   "tokens": [
     {
       "token_hash": "aba64741cfcd162fbd9d5dee4b81f8fac2906ed6f12c5283f241dd4f5d9cb423",
@@ -9777,6 +9777,23 @@
       "revokedAt": null,
       "expiresAt": null,
       "created_at": "2026-12-15T04:54:24.074Z"
+    },
+    {
+      "id": "b5e098fc734ba430",
+      "token_hash": "b5e098fc734ba430b1915076d6b2d093c5f51a45e8c844592c75cdbfaa98f53a",
+      "token_hash_legacy": "93709286efc69aef8b298a707de7efc9748b70febaa62391201a55710d27e907",
+      "hash_algo": "v2",
+      "bot_id": "9019471849",
+      "username": "official_dapi17",
+      "owner": "8759780072",
+      "user": "official_dapi17",
+      "role": "USER",
+      "status": "active",
+      "sc": "tele",
+      "revoked": false,
+      "revokedAt": null,
+      "expiresAt": null,
+      "created_at": "2026-12-15T06:49:07.167Z"
     }
   ]
 }
