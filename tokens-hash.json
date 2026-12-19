@@ -1,7 +1,7 @@
 {
   "v": 1,
-  "updated_at": "2026-12-19T03:32:12.691Z",
-  "total": 885,
+  "updated_at": "2026-12-19T09:43:29.612Z",
+  "total": 886,
   "tokens": [
     {
       "token_hash": "aba64741cfcd162fbd9d5dee4b81f8fac2906ed6f12c5283f241dd4f5d9cb423",
@@ -10542,6 +10542,23 @@
       "revokedAt": null,
       "expiresAt": null,
       "created_at": "2026-12-19T03:32:10.083Z"
+    },
+    {
+      "id": "61881b179a09b8d9",
+      "token_hash": "61881b179a09b8d9dc37439e28c953c68613e7288bd68c6b804655896f13d376",
+      "token_hash_legacy": "f5605340a8ac3cfd5740e7a4380bb068d015f71d9cd7393b74d6797dc709869f",
+      "hash_algo": "v2",
+      "bot_id": "9140694153",
+      "username": "official_apple_support706",
+      "owner": "9140184623",
+      "user": "official_apple_support706",
+      "role": "USER",
+      "status": "active",
+      "sc": "tele",
+      "revoked": false,
+      "revokedAt": null,
+      "expiresAt": null,
+      "created_at": "2026-12-19T09:43:27.466Z"
     }
   ]
 }
