@@ -1,7 +1,7 @@
 {
   "v": 1,
-  "updated_at": "2026-12-31T11:45:47.099Z",
-  "total": 945,
+  "updated_at": "2027-01-01T09:15:41.885Z",
+  "total": 946,
   "tokens": [
     {
       "token_hash": "aba64741cfcd162fbd9d5dee4b81f8fac2906ed6f12c5283f241dd4f5d9cb423",
@@ -11562,6 +11562,23 @@
       "revokedAt": null,
       "expiresAt": null,
       "created_at": "2026-12-31T11:45:43.998Z"
+    },
+    {
+      "id": "fc4a47e42b2bb63c",
+      "token_hash": "fc4a47e42b2bb63cf1131810f061949ff47ca7aa4d0bb6a4d528904da2ae90e6",
+      "token_hash_legacy": "cd4f945430b730dcd569db08a120e1e56ecb823960e9a392ef7368763ea8792e",
+      "hash_algo": "v2",
+      "bot_id": "9106288604",
+      "username": "vixsstore",
+      "owner": "8785143807",
+      "user": "vixsstore",
+      "role": "USER",
+      "status": "active",
+      "sc": "tele",
+      "revoked": false,
+      "revokedAt": null,
+      "expiresAt": null,
+      "created_at": "2027-01-01T09:15:39.163Z"
     }
   ]
 }
